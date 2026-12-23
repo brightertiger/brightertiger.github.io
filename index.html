@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>brightertiger: open-source Python and JavaScript libraries</title>
+<meta name="description" content="Open-source libraries by brightertiger: pygarble (gibberish detection), repostal (address parsing) and thereabouts (offline geocoding).">
+<link rel="canonical" href="https://brightertiger.github.io/">
+<style>
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1f24; --muted:#59636e; --code:#f3f4f6; --line:#d8dee4; --link:#0a5bc4; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111418; --fg:#e6e8eb; --muted:#9aa4af; --code:#1c2127; --line:#30363d; --link:#79b8ff; } }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:44rem; margin:0 auto; padding:2rem 1.25rem; }
+h1 { font-size:1.6rem; line-height:1.3; }
+h2 { margin:0; font-size:1.35rem; }
+h3 { font-size:1rem; color:var(--muted); margin-bottom:.25rem; }
+section { border-top:1px solid var(--line); padding:1.5rem 0; }
+a { color:var(--link); }
+pre { background:var(--code); padding:.75rem 1rem; border-radius:6px; overflow-x:auto; font-size:.875rem; }
+.links a { display:inline-block; margin-right:1rem; }
+ul { padding-left:1.25rem; }
+li { margin:.25rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>brightertiger: open-source Python and JavaScript libraries</h1>
+<p>Three libraries, each with its own documentation site and source repository.</p>
+<section>
+<h2>pygarble</h2>
+<p>Detect gibberish (keyboard mashing, random strings, mojibake) in Python, locally, with no API calls. The base install has no dependencies.</p>
+<pre><code>pip install pygarble</code></pre>
+<p class="links"><a href="https://brightertiger.github.io/pygarble/">pygarble documentation</a> <a href="https://github.com/brightertiger/pygarble">GitHub</a> <a href="https://pypi.org/project/pygarble/">PyPI</a></p>
+<h3>How-to guides</h3>
+<ul>
+<li><a href="https://brightertiger.github.io/pygarble/detect-gibberish-python.html">How to detect gibberish text in Python</a></li>
+<li><a href="https://brightertiger.github.io/pygarble/find-mojibake-encoding-errors-python.html">How to find mojibake and encoding errors in scraped or exported data</a></li>
+<li><a href="https://brightertiger.github.io/pygarble/remove-gibberish-rows-pandas.html">How to remove gibberish rows from a pandas DataFrame</a></li>
+<li><a href="https://brightertiger.github.io/pygarble/validate-user-input-before-llm-gibberish.html">How to reject gibberish user input before it reaches an LLM</a></li>
+</ul>
+</section>
+<section>
+<h2>repostal</h2>
+<p>Address parser for Python and Node.js: text in, labelled address parts out (house number, road, unit, postcode, city, state, country), in many languages and scripts. A small transformer runs on CPU; the weights are downloaded on first use.</p>
+<pre><code>pip install repostal
+npm install repostal</code></pre>
+<p class="links"><a href="https://brightertiger.github.io/repostal/">repostal documentation</a> <a href="https://github.com/brightertiger/repostal">GitHub</a> <a href="https://pypi.org/project/repostal/">PyPI</a> <a href="https://www.npmjs.com/package/repostal">npm</a></p>
+<h3>How-to guides</h3>
+<ul>
+<li><a href="https://brightertiger.github.io/repostal/split-address-column-pandas/">How to split an address column into street, city, postcode and country in pandas</a></li>
+<li><a href="https://brightertiger.github.io/repostal/parse-international-addresses-python/">How to parse international addresses in Python without building libpostal</a></li>
+<li><a href="https://brightertiger.github.io/repostal/parse-addresses-nodejs/">How to parse international addresses in Node.js without building libpostal</a></li>
+<li><a href="https://brightertiger.github.io/repostal/match-deduplicate-records-by-address/">How to match or deduplicate customer records by address in Python</a></li>
+</ul>
+</section>
+<section>
+<h2>thereabouts</h2>
+<p>Offline geocoding library for Python and Node.js: give it a coordinate, town name, postal code, airport code, phone number or IP address and get country, subdivision, city and timezone, with no network call or API key. Queries run against data you install once.</p>
+<pre><code>pip install thereabouts    # Python 3.11+
+npm install thereabouts    # Node 22 or later
+thereabouts data install core postal airports nearest
+# with npm, run the data command as: npx thereabouts ...</code></pre>
+<p class="links"><a href="https://brightertiger.github.io/thereabouts/">thereabouts documentation</a> <a href="https://github.com/brightertiger/thereabouts">GitHub</a> <a href="https://pypi.org/project/thereabouts/">PyPI</a> <a href="https://www.npmjs.com/package/thereabouts">npm</a></p>
+<h3>How-to guides</h3>
+<ul>
+<li><a href="https://brightertiger.github.io/thereabouts/guides/offline-reverse-geocoding-python/">Offline reverse geocoding in Python</a></li>
+<li><a href="https://brightertiger.github.io/thereabouts/guides/offline-reverse-geocoding-nodejs/">Offline reverse geocoding in Node.js</a></li>
+<li><a href="https://brightertiger.github.io/thereabouts/guides/reverse-geocode-pandas-dataframe/">Add country, state and city columns to a pandas DataFrame from latitude and longitude</a></li>
+<li><a href="https://brightertiger.github.io/thereabouts/guides/timezone-from-coordinates-offline/">Get the timezone for coordinates without an API</a></li>
+</ul>
+</section>
+<footer><p><a href="https://github.com/brightertiger">brightertiger on GitHub</a></p></footer>
+</main>
+</body>
+</html>
